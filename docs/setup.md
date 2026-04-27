@@ -36,3 +36,7 @@ INSTALLED_APPS = [
 ```
 pipenv install djangorestframework
 ```
+
+```
+python manage.py createsuperuser
+```
