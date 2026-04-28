@@ -1,0 +1,37 @@
+@baseUrl = http://localhost:8000
+
+### Increase Stock (Stock IN)
+POST {{baseUrl}}/api/adjust-stock/
+Content-Type: application/json
+
+{
+    "product_id": 1,
+    "quantity": 10,
+    "movement_type": "IN"
+}
+
+### Decrease Stock (Stock OUT)
+POST {{baseUrl}}/api/adjust-stock/
+Content-Type: application/json
+
+{
+    "product_id": 1,
+    "quantity": 10,
+    "movement_type": "OUT"
+}
+
+### Try to decrease more than available (Should fail)
+POST {{baseUrl}}/api/adjust-stock/
+Content-Type: application/json
+
+{
+    "product_id": 1,
+    "quantity": 99999,
+    "movement_type": "OUT",
+    "notes": "Testing insufficient stock"
+}
+
+
+### Get inventory history using ViewSet action
+GET {{baseUrl}}/api/inventory/1/history/
+Content-Type: application/json

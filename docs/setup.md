@@ -40,3 +40,10 @@ pipenv install djangorestframework
 ```
 python manage.py createsuperuser
 ```
+
+```
+INSTALLED_APPS = [
+    ...
+    'rest_framework',
+]
+```
