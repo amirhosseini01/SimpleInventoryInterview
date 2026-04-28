@@ -6,7 +6,7 @@ Content-Type: application/json
 
 {
     "product_id": 1,
-    "quantity": 500,
+    "quantity": 251,
     "movement_type": "IN"
 }
 
@@ -16,7 +16,7 @@ Content-Type: application/json
 
 {
     "product_id": 1,
-    "quantity": 250,
+    "quantity": 11,
     "movement_type": "OUT"
 }
 
