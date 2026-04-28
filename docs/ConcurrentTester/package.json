@@ -1,0 +1,13 @@
+{
+    "name": "stock-concurrent-tester",
+    "version": "1.0.0",
+    "scripts": {
+        "test": "node concurrent-test.js",
+        "simple": "node simple-concurrent.js",
+        "test:batch": "node concurrent-test.js --batch",
+        "test:high": "node concurrent-test.js --concurrent=50 --product=1 --quantity=5"
+    },
+    "dependencies": {
+        "axios": "^1.6.0"
+    }
+}
